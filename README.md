@@ -275,6 +275,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 |------------------------------------------------|------|--------------|----------|--------|-------|-----------|-------------|
 | [agent-manager](https://agent-manager.dev)     | TUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [bb](https://getbb.app)                        | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Bello](https://github.com/Makson179/Bello)    | CLI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Conductor](https://conductor.build)           | GUI  | -            | Your sub | -      | -     | -         | No          |
 | [herdr](https://herdr.dev)                     | TUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Orca](https://onorca.dev)                     | GUI  | -            | Your sub | -      | -     | -         | Yes         |
