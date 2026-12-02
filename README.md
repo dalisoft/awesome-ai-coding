@@ -143,7 +143,6 @@ See [AI providers](https://github.com/dalisoft/awesome-hosting#llminference-api)
 | Real API Pricing | <https://realapipricing.com/#lang=en&view=allowance>        |
 | TokenMost        | <https://tokenmost.com/en.html>                             |
 | WokeyAI          | <https://wokey.ai/claude-usage-limits>                      |
-| ModelTab         | <https://modeltab.app/prices>                               |
 
 ---
 
