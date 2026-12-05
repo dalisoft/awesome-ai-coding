@@ -111,10 +111,13 @@ This method known as: Auto-switch, Auto Router
 |---------------------------------------------------------------------|--------------|-------|-----------------------------|
 | [BTL Runtime](https://runtime.badtheorylabs.com)                    | 4%           | $5    | -                           |
 | [Factory Router](https://factory.ai/news/factory-router)            | 0%           | -     | [Droid](https://factory.ai) |
+| [FireRouter](https://app.fireworks.ai/fire-router)                  | -            | $1    | -                           |
+| [Fireworks Nexus](https://nexus.fireworks.ai)                       | $8/m         | -     |                             |
 | [Kilo Auto Efficient](https://kilo.ai/auto-model)                   | 0%           | -     | -                           |
 | [NadirClaw](https://github.com/NadirRouter/NadirClaw)               | -            | -     | -                           |
 | [OpenRouter Auto](https://openrouter.ai/openrouter/auto)            | Platform Fee | -     | -                           |
 | [Orca Router](https://www.orcarouter.ai/solutions/adaptive-routing) | 0%           | -     | -                           |
+| [Standard Compute](https://docs.standardcompute.com/models)         | Fixed rate   | $0.25 | -                           |
 | [Weave Router](https://github.com/workweave/router)                 | -            | -     | -                           |
 
 ### Fusion Model Routers
@@ -124,12 +127,14 @@ This method known as: Fusion, Smart Router.
 How it works: it asks Advisor (smart) model for hard question or planning
 while executes with Build (cheap) model.
 
-| Name                                                         | Fee          | Trial | Tied to                                   |
-|--------------------------------------------------------------|--------------|-------|-------------------------------------------|
-| [Anthropic Advisor](https://code.claude.com/docs/en/advisor) | Model fee    | -     | [Claude API](https://platform.claude.com) |
-| [Devin Fusion](https://cognition.com/blog/devin-fusion)      | 0%           | -     | [Devin CLI](https://devin.ai/cli)         |
-| [OpenRouter Fusion](https://openrouter.ai/openrouter/fusion) | Platform Fee | -     | -                                         |
-| [Sakana Fugu](https://sakana.ai/fugu)                        | Fixed rate   | -     |                                           |
+| Name                                                                                | Fee          | Trial | Tied to                                               |
+|-------------------------------------------------------------------------------------|--------------|-------|-------------------------------------------------------|
+| [Anthropic Advisor](https://code.claude.com/docs/en/advisor)                        | Model fee    | -     | [Claude](https://claude.com)                          |
+| [Antigravity Orchestrator](https://antigravity.google/docs/models)                  | 0%           | -     | [Antigravity](https://antigravity.google)             |
+| [Copilot Fusion](https://docs.github.com/en/copilot/concepts/models/copilot-fusion) | Model fee    | -     | [GitHub Copilot](https://github.com/features/copilot) |
+| [Devin Fusion](https://cognition.com/blog/devin-fusion)                             | 0%           | -     | [Devin](https://devin.ai)                             |
+| [OpenRouter Fusion](https://openrouter.ai/openrouter/fusion)                        | Platform Fee | -     | -                                                     |
+| [Sakana Fugu](https://sakana.ai/fugu)                                               | Fixed rate   | -     |                                                       |
 
 ### Tokens
 
@@ -337,8 +342,8 @@ MIT
 [proxy-ccapi-ref]: https://ccapi.us/register?aff=wnpz7zef
 [proxy-claudeapi-ref]: https://console.claudeapi.com/register?aff=Lnhb
 [proxy-code0-ref]: https://console.code0.ai/register?aff=WkDx
-[proxy-codebyai-ref]: https://www.codebyai.net
 [proxy-codebyai-price]: https://www.codebyai.net/pricing
+[proxy-codebyai-ref]: https://www.codebyai.net
 [proxy-codeilab-ref]: https://www.codeilab.com
 [proxy-packy-ref]: https://www.packyapi.com/register?aff=Ihn8
 [qoder-ref]: https://qoder.com/activities?referral_code=TjQyb4rYFJ92tZNDn4ZrELfNcOryH2jE
