@@ -147,6 +147,7 @@ See [AI providers](https://github.com/dalisoft/awesome-hosting#llminference-api)
 | DevForth         | <https://devforth.io/agents-for-code/?sortby=monthly-value> |
 | Real API Pricing | <https://realapipricing.com/#lang=en&view=allowance>        |
 | TokenMost        | <https://tokenmost.com/en.html>                             |
+| TokenPlans       | <https://tokenplans.dev/>                                   |
 | WokeyAI          | <https://wokey.ai/claude-usage-limits>                      |
 
 ---
