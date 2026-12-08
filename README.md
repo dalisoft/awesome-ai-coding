@@ -283,6 +283,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | [Bello](https://github.com/Makson179/Bello)    | CLI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Conductor](https://conductor.build)           | GUI  | -            | Your sub | -      | -     | -         | No          |
 | [herdr](https://herdr.dev)                     | TUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [intentic](https://intentic.dev)               | GUI  | -            | Your sub | -      | -     | Yes       | Yes         |
 | [Orca](https://onorca.dev)                     | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Orchestrator](https://orchestrator.inc)       | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Paradev](https://paradev.com)                 | GUI  | -            | Your sub | -      | -     | -         | Yes         |
