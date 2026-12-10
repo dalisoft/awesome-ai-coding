@@ -70,6 +70,7 @@ sorted by minimal plan price.
 | [ClaudeAPI][proxy-claudeapi-ref]             | [Pricing][proxy-claudeapi-ref] (<= 20% off)   | -     | -           |
 | [B AI](https://b.ai)                         | [Pricing](https://b.ai) (<= unknown)          | -     | -           |
 | [UberLLM](https://uberllm.dev)               | [Pricing](https://uberllm.dev/models)         | -     | -           |
+| [Imagera](https://imagera.ai/llm-api)        | [Pricing](https://imagera.ai/models)          | -     | -           |
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
 
 ### Subscriptions
@@ -283,6 +284,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | [Bello](https://github.com/Makson179/Bello)    | CLI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Conductor](https://conductor.build)           | GUI  | -            | Your sub | -      | -     | -         | No          |
 | [herdr](https://herdr.dev)                     | TUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [intentic](https://intentic.dev)               | GUI  | -            | Your sub | -      | -     | Yes       | Yes         |
 | [Meldom](https://meldom.com)                   | GUI  | $99 once     | Your sub | -      | -     | -         | No          |
 | [Orca](https://onorca.dev)                     | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Orchestrator](https://orchestrator.inc)       | GUI  | -            | Your sub | -      | -     | -         | Yes         |
@@ -311,6 +313,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | Helicon                  | <https://github.com/HarjjotSinghh/helicon>               |
 | mcp-ai-slop-checker      | <https://github.com/parweb/mcp-ai-slop-checker>          |
 | orcareplay               | <https://github.com/Continuum-AI-Corp/OrcaReplay>        |
+| ProPR                    | <https://propr.dev/>                                     |
 | second-brain-starter-kit | <https://github.com/tonydzi/second-brain-starter-kit>    |
 | show-your-work           | <https://github.com/iamumeransari/claude-show-your-work> |
 | sillage                  | <https://github.com/MarlBurroW/sillage>                  |
