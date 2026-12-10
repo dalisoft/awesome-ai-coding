@@ -285,6 +285,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | [Conductor](https://conductor.build)           | GUI  | -            | Your sub | -      | -     | -         | No          |
 | [herdr](https://herdr.dev)                     | TUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [intentic](https://intentic.dev)               | GUI  | -            | Your sub | -      | -     | Yes       | Yes         |
+| [Meldom](https://meldom.com)                   | GUI  | $99 once     | Your sub | -      | -     | -         | No          |
 | [Orca](https://onorca.dev)                     | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Orchestrator](https://orchestrator.inc)       | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Paradev](https://paradev.com)                 | GUI  | -            | Your sub | -      | -     | -         | Yes         |
