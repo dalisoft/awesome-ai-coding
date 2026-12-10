@@ -310,6 +310,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | Helicon                  | <https://github.com/HarjjotSinghh/helicon>               |
 | mcp-ai-slop-checker      | <https://github.com/parweb/mcp-ai-slop-checker>          |
 | orcareplay               | <https://github.com/Continuum-AI-Corp/OrcaReplay>        |
+| ProPR                    | <https://propr.dev/>                                    |
 | second-brain-starter-kit | <https://github.com/tonydzi/second-brain-starter-kit>    |
 | show-your-work           | <https://github.com/iamumeransari/claude-show-your-work> |
 | sillage                  | <https://github.com/MarlBurroW/sillage>                  |
