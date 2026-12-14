@@ -220,6 +220,7 @@ List of AI-powered cloud-based developer tools.
 | [Builder](https://builder.io)               | [Pro](https://www.builder.io/m/pricing) (30 \$/m)        | No            | Yes       | No          | Frontend   |
 
 ---
+| [AI Code Detector](https://ai-code-detector.com/for-teachers) | [Pro](https://ai-code-detector.com/pricing) (9 \$/m) | No | Yes | No | - |
 
 ## AI Agents
 
