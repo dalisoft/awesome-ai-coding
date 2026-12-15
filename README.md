@@ -69,6 +69,7 @@ sorted by minimal plan price.
 | [Code0][proxy-code0-ref]                     | [Pricing][proxy-code0-ref] (<= 65% off)       | -     | -           |
 | [ClaudeAPI][proxy-claudeapi-ref]             | [Pricing][proxy-claudeapi-ref] (<= 20% off)   | -     | -           |
 | [B AI](https://b.ai)                         | [Pricing](https://b.ai) (<= unknown)          | -     | -           |
+| [Fruit AI Relay][proxy-fruit-ref]            | [Pricing][proxy-fruit-ref]                    | ¥1    | -           |
 | [UberLLM](https://uberllm.dev)               | [Pricing](https://uberllm.dev/models)         | -     | -           |
 | [Imagera](https://imagera.ai/llm-api)        | [Pricing](https://imagera.ai/models)          | -     | -           |
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
@@ -350,6 +351,7 @@ MIT
 [proxy-codebyai-price]: https://www.codebyai.net/pricing
 [proxy-codebyai-ref]: https://www.codebyai.net
 [proxy-codeilab-ref]: https://www.codeilab.com
+[proxy-fruit-ref]: https://www.cscxigua.com/en/
 [proxy-packy-ref]: https://www.packyapi.com/register?aff=Ihn8
 [qoder-ref]: https://qoder.com/activities?referral_code=TjQyb4rYFJ92tZNDn4ZrELfNcOryH2jE
 [replit-ref]: https://replit.com/refer/dalisoft
