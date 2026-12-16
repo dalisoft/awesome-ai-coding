@@ -278,24 +278,25 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 
 ## Orchestrators
 
-| Name                                           | Type | Minimal plan | Usage    | Limits | Trial | Free plan | Open Source |
-|------------------------------------------------|------|--------------|----------|--------|-------|-----------|-------------|
-| [agent-manager](https://agent-manager.dev)     | TUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [bb](https://getbb.app)                        | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [Bello](https://github.com/Makson179/Bello)    | CLI  | -            | Your sub | -      | -     | -         | Yes         |
-| [Conductor](https://conductor.build)           | GUI  | -            | Your sub | -      | -     | -         | No          |
-| [herdr](https://herdr.dev)                     | TUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [intentic](https://intentic.dev)               | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [lpm](https://lpm.cx)                          | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [Meldom](https://meldom.com)                   | GUI  | $99 once     | Your sub | -      | -     | -         | No          |
-| [Orca](https://onorca.dev)                     | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [Orchestrator](https://orchestrator.inc)       | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [Paradev](https://paradev.com)                 | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [Paseo](https://paseo.sh)                      | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [super.engineering](https://super.engineering) | GUI  | -            | Your sub | -      | -     | -         | No          |
-| [T3 Code](https://t3.codes)                    | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [Tesseract](https://tesseract.dev)             | GUI  | -            | Your sub | -      | -     | -         | No          |
-| [Traycer](https://traycer.ai)                  | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| Name                                                  | Type | Minimal plan | Usage    | Limits | Trial | Free plan | Open Source |
+|-------------------------------------------------------|------|--------------|----------|--------|-------|-----------|-------------|
+| [agent-manager](https://agent-manager.dev)            | TUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [AndCode](https://github.com/yuga-hashimoto/and-code) | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [bb](https://getbb.app)                               | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Bello](https://github.com/Makson179/Bello)           | CLI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Conductor](https://conductor.build)                  | GUI  | -            | Your sub | -      | -     | -         | No          |
+| [herdr](https://herdr.dev)                            | TUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [intentic](https://intentic.dev)                      | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [lpm](https://lpm.cx)                                 | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Meldom](https://meldom.com)                          | GUI  | $99 once     | Your sub | -      | -     | -         | No          |
+| [Orca](https://onorca.dev)                            | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Orchestrator](https://orchestrator.inc)              | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Paradev](https://paradev.com)                        | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Paseo](https://paseo.sh)                             | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [super.engineering](https://super.engineering)        | GUI  | -            | Your sub | -      | -     | -         | No          |
+| [T3 Code](https://t3.codes)                           | GUI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Tesseract](https://tesseract.dev)                    | GUI  | -            | Your sub | -      | -     | -         | No          |
+| [Traycer](https://traycer.ai)                         | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 
 ---
 
