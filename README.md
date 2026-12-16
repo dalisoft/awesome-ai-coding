@@ -281,7 +281,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | Name                                                  | Type | Minimal plan | Usage    | Limits | Trial | Free plan | Open Source |
 |-------------------------------------------------------|------|--------------|----------|--------|-------|-----------|-------------|
 | [agent-manager](https://agent-manager.dev)            | TUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [AndCode](https://github.com/yuga-hashimoto/and-code) | GUI  | -            | Your sub | -      | -     | Yes       | Yes         |
+| [AndCode](https://github.com/yuga-hashimoto/and-code) | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [bb](https://getbb.app)                               | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Bello](https://github.com/Makson179/Bello)           | CLI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Conductor](https://conductor.build)                  | GUI  | -            | Your sub | -      | -     | -         | No          |
