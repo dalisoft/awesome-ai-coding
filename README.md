@@ -285,7 +285,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | [Bello](https://github.com/Makson179/Bello)    | CLI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Conductor](https://conductor.build)           | GUI  | -            | Your sub | -      | -     | -         | No          |
 | [herdr](https://herdr.dev)                     | TUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [intentic](https://intentic.dev)               | GUI  | -            | Your sub | -      | -     | Yes       | Yes         |
+| [intentic](https://intentic.dev)               | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [lpm](https://lpm.cx)                          | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Meldom](https://meldom.com)                   | GUI  | $99 once     | Your sub | -      | -     | -         | No          |
 | [Orca](https://onorca.dev)                     | GUI  | -            | Your sub | -      | -     | -         | Yes         |
@@ -294,8 +294,8 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | [Paseo](https://paseo.sh)                      | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [super.engineering](https://super.engineering) | GUI  | -            | Your sub | -      | -     | -         | No          |
 | [T3 Code](https://t3.codes)                    | GUI  | -            | Your sub | -      | -     | -         | Yes         |
-| [Tesseract](https://tesseract.dev)             | GUI  | -            | Your sub | -      | -     | Yes       | No          |
-| [Traycer](https://traycer.ai)                  | GUI  | -            | Your sub | -      | -     | Yes       | Yes         |
+| [Tesseract](https://tesseract.dev)             | GUI  | -            | Your sub | -      | -     | -         | No          |
+| [Traycer](https://traycer.ai)                  | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 
 ---
 
