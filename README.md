@@ -295,6 +295,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | [super.engineering](https://super.engineering) | GUI  | -            | Your sub | -      | -     | -         | No          |
 | [T3 Code](https://t3.codes)                    | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Tesseract](https://tesseract.dev)             | GUI  | -            | Your sub | -      | -     | Yes       | No          |
+| [Traycer](https://traycer.ai)                  | GUI  | -            | Your sub | -      | -     | Yes       | Yes         |
 
 ---
 
