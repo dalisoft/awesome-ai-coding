@@ -73,6 +73,7 @@ sorted by minimal plan price.
 | [UberLLM](https://uberllm.dev)               | [Pricing](https://uberllm.dev/models)         | -     | -           |
 | [Imagera](https://imagera.ai/llm-api)        | [Pricing](https://imagera.ai/models)          | -     | -           |
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
+| [QCode.cc](https://qcode.cc)                 | [Pricing](https://qcode.cc/en/models)         | -     | -           |
 
 ### Subscriptions
 
