@@ -233,6 +233,7 @@ List of AI-powered cloud-based developer tools.
 | [Hermes](https://hermes-agent.nousresearch.com)     | BYOK                                                         | Tokens               | -                | -     | -         | Yes         |
 | [OpenCode Desktop](https://github.com/sst/opencode) | [Go](https://opencode.ai/go) or [see providers](#providers)  | Tokens, Subscription | -                | -     | Yes       | Yes         |
 | [ZCode](https://zcode.z.ai/en)                      | BYOK or [GLM Coding][z-ai-ref]                               | Tokens, Subscription | -                |       | No        | Yes         |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | Freemium | - |
 
 ---
 
