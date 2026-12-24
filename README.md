@@ -71,7 +71,7 @@ sorted by minimal plan price.
 | [B AI](https://b.ai)                         | [Pricing](https://b.ai) (<= unknown)          | -     | -           |
 | [Fruit AI Relay][proxy-fruit-ref]            | [Pricing][proxy-fruit-ref]                    | ¥1    | -           |
 | [MixAI](https://imixai.xyz)                  | [Pricing](https://imixai.xyz/pricing)         | -     | -           |
-| [MartLLM][proxy-martllm-ref]                 | [Pricing][proxy-martllm-price]                | -     | -           |
+| [MartLLM](https://martllm.com)               | [Pricing](https://martllm.com/models)         | -     | -           |
 | [Imagera](https://imagera.ai/llm-api)        | [Pricing](https://imagera.ai/models)          | -     | -           |
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
 | [QCode.cc](https://qcode.cc)                 | [Pricing](https://qcode.cc/en/models)         | -     | -           |
@@ -358,8 +358,6 @@ MIT
 [proxy-codebyai-ref]: https://www.codebyai.net
 [proxy-codeilab-ref]: https://www.codeilab.com
 [proxy-fruit-ref]: https://www.cscxigua.com/en/
-[proxy-martllm-price]: https://martllm.com/models?ref=agent:awesome-ai-coding
-[proxy-martllm-ref]: https://martllm.com/?ref=agent:awesome-ai-coding
 [proxy-packy-ref]: https://www.packyapi.com/register?aff=Ihn8
 [qoder-ref]: https://qoder.com/activities?referral_code=TjQyb4rYFJ92tZNDn4ZrELfNcOryH2jE
 [replit-ref]: https://replit.com/refer/dalisoft
