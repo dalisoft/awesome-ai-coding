@@ -76,6 +76,7 @@ sorted by minimal plan price.
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
 | [QCode.cc](https://qcode.cc)                 | [Pricing](https://qcode.cc/en/models)         | -     | -           |
 | [AI Code With](https://aicodewith.ai/en)     | [Pricing](https://aicodewith.ai/en/pricing)   | -     | -           |
+| [CLAUDECLUB claude-kk][proxy-claudekk-ref]   | [Basic][proxy-claudekk-ref] (¥300/m)          | -     | -           |
 
 ### Subscriptions
 
@@ -355,6 +356,7 @@ MIT
 [proxy-cavoti-ref]: https://cavoti.com/register?aff=K6XBNP53XWY9
 [proxy-ccapi-ref]: https://ccapi.us/register?aff=wnpz7zef
 [proxy-claudeapi-ref]: https://console.claudeapi.com/register?aff=Lnhb
+[proxy-claudekk-ref]: https://claude.kk666.best
 [proxy-code0-ref]: https://console.code0.ai/register?aff=WkDx
 [proxy-codebyai-price]: https://www.codebyai.net/pricing
 [proxy-codebyai-ref]: https://www.codebyai.net
