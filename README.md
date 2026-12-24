@@ -313,6 +313,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 | Aident Loadout           | <https://aident.ai>                                      |
 | aisw                     | <https://github.com/burakdede/aisw>                      |
 | ax                       | <https://github.com/Necmttn/ax>                          |
+| ClickHouse Loom          | <https://github.com/ClickHouse/loom>                     |
 | codex-profiles           | <https://github.com/Ducksss/codex-profiles>              |
 | coven                    | <https://github.com/OpenCoven/coven>                     |
 | DESIGN:OS                | <https://github.com/jangtrinh/design-os>                 |
