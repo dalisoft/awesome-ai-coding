@@ -103,6 +103,7 @@ sorted by minimal plan price.
 | [Ollama Cloud](https://ollama.com/pricing)                | [Pro](https://ollama.com/pricing) (20 \$/m)                                                                 | -            | $60 usage             |
 | [synthetic][synthetic-ref]                                | [Standard][synthetic-ref] (20 \$/m)                                                                         | -            | 135 msg / 5-hr        |
 | [Imagera Code](https://imagera.ai/code)                   | [Pro](https://imagera.ai/code) (20 \$/m)                                                                    | -            | 3-hr + weekly limits  |
+| [CLAUDECLUB claude-kk](https://claude.kk666.best)         | [Basic](https://claude.kk666.best) (¥300/m, ~42 \$/m)                                                       | -            | Claude Code environment client |
 | [Cerebras Code](https://www.cerebras.ai/code) ⛔️          | [Pro](https://www.cerebras.ai/code) (50 \$/m)                                                               | -            | 24 M. Tokens / day    |
 | [Alibaba AI Coding Plan][alibaba-cloud-ref]               | [Pro][alibaba-cloud-ref] (50 \$/m)                                                                          | -            | <= 90,000 req / month |
 | [Zyloo](https://zyloo.io)                                 | [PRO](https://zyloo.io/subscription) (76 \$/m)                                                              | -            | -                     |
