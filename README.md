@@ -337,6 +337,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 - <https://github.com/inmve/free-ai-coding>
 - <https://github.com/mahmoudsajjadi/awesome-ai-coding-tools>
 - <https://codeai.sh/>
+- <https://github.com/lsszz2100/Claude_100>
 
 ---
 
