@@ -75,6 +75,7 @@ sorted by minimal plan price.
 | [Imagera](https://imagera.ai/llm-api)        | [Pricing](https://imagera.ai/models)          | -     | -           |
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
 | [QCode.cc](https://qcode.cc)                 | [Pricing](https://qcode.cc/en/models)         | -     | -           |
+| [AI Code With](https://aicodewith.ai/en)     | [Pricing](https://aicodewith.ai/en/pricing)   | -     | -           |
 
 ### Subscriptions
 
