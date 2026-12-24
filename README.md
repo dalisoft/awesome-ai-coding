@@ -71,7 +71,7 @@ sorted by minimal plan price.
 | [B AI](https://b.ai)                         | [Pricing](https://b.ai) (<= unknown)          | -     | -           |
 | [Fruit AI Relay][proxy-fruit-ref]            | [Pricing][proxy-fruit-ref]                    | ¥1    | -           |
 | [MixAI](https://imixai.xyz)                  | [Pricing](https://imixai.xyz/pricing)         | -     | -           |
-| [UberLLM](https://uberllm.dev)               | [Pricing](https://uberllm.dev/models)         | -     | -           |
+| [MartLLM](https://martllm.com)               | [Pricing](https://martllm.com/models)         | -     | -           |
 | [Imagera](https://imagera.ai/llm-api)        | [Pricing](https://imagera.ai/models)          | -     | -           |
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
 | [QCode.cc](https://qcode.cc)                 | [Pricing](https://qcode.cc/en/models)         | -     | -           |
