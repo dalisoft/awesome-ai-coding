@@ -76,6 +76,7 @@ sorted by minimal plan price.
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
 | [QCode.cc](https://qcode.cc)                 | [Pricing](https://qcode.cc/en/models)         | -     | -           |
 | [AI Code With](https://aicodewith.ai/en)     | [Pricing](https://aicodewith.ai/en/pricing)   | -     | -           |
+| [claude-kk](https://claude.kk666.best)       | [Basic](https://claude.kk666.best) (¥300/m)   | -     | -           |
 
 ### Subscriptions
 
