@@ -76,6 +76,7 @@ sorted by minimal plan price.
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
 | [QCode.cc](https://qcode.cc)                 | [Pricing](https://qcode.cc/en/models)         | -     | -           |
 | [AI Code With](https://aicodewith.ai/en)     | [Pricing](https://aicodewith.ai/en/pricing)   | -     | -           |
+| [ApiRuna](https://apiruna.ai/)               | [Pricing](https://apiruna.ai/pricing)         | -     | -           |
 
 ### Subscriptions
 
