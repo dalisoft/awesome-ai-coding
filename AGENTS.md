@@ -23,3 +23,5 @@ Every external PR is audited automatically by `dalisoft/awesome-ci-action`. Veri
 - **Subscriptions vs Proxies:** `Providers > Subscriptions` accepts official first-party subscriptions and legitimate official-partnership token passes/plans (e.g., Vercel Token Pass, RouterPlus DeepSeek Pass, Kilo Pass, Cline Pass). Unofficial/shadow reseller proxies belong in `Providers > Proxy services`.
 - **Pricing & sorting:** Paid plans must list flat monthly pricing (`$/m`, no yearly discount math) matching the live pricing page, sorted ascending by price. Free/OSS Tools, Coding Agents, Orchestrators, and Resources do not require paid plans.
 - **Language:** Website must have an English version.
+
+- **Status badges:** If an entry has a broken link, is in beta/unmaintained/deprecated/EOL, or commercial (matching the `## Status` legend in `README.md`), append the appropriate status badge right after `[Name](url)` (e.g. `⚠️`, `⛔️`, `❌`, `🛑`, `💲`). Never add `✅` (maintainer-only).
