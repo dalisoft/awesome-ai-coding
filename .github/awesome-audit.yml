@@ -1,0 +1,47 @@
+# .github/awesome-audit.yml for dalisoft/awesome-ai-coding
+authorized_access:
+  - dalisoft
+  - dependabot[bot]
+minimum_account_age: 60 # days
+minimum_project_age: 45 # days
+auto_close_project_age: 15 # auto-reject & close PRs for projects <= 15d old
+minimum_github_stars: 15
+require_starred: true
+require_branch_up_to_date: warn # warn (optional/preferred) | fail | off
+signed_commits: true
+auto_merge_min_score: 0.81
+reject_max_score: 0.34
+
+pr:
+  presets: conventional-commits
+  title: check    # check | skip (default: skip)
+  commits: skip   # check | skip (default: skip)
+  branch: skip    # check | skip (default: skip)
+
+reviewer:
+  name: Davlatjon Shavkatov
+  email: opensource@dalisoft.uz
+  on_behalf_of: Dav
+  url: https://github.com/dalisoft
+
+models:
+  vision: gpt-6-luna
+  vision_reasoning_effort: high
+
+checks:
+  require_english: true
+  require_public_pricing: false
+  require_self_serve: false
+  verify_pricing_table: true
+
+criteria:
+  include: >
+    AI code editor/IDE, IDE extension, AI coding agent, multi-agent coding orchestrator,
+    coding SaaS, coding LLM proxy/router/official subscription, or AI coding dev tool
+  exclude: >
+    Raw model weights, generic non-coding chatbot, AI code detector for teachers,
+    UI component kit, CMS, VPS host, or dead site
+  extra_rules:
+    - 'Providers > Subscriptions accepts official first-party subscriptions and legitimate official-partnership token passes/plans (e.g., Vercel Token Pass, RouterPlus DeepSeek Pass, Kilo Pass, Cline Pass); unofficial/shadow reseller proxies go to Providers > Proxy services.'
+    - 'Paid plans must list flat monthly pricing ($/m, no yearly discount math) with direct canonical links (no referrals, no trailing slash, no bottom reference cites) and an English version of the site.'
+    - 'SaaS / Web-app is for AI coding web-app builders (e.g., Lovable); Subscription plan trackers should show API-equivalent value or plan task limits; free/OSS Tools, Coding Agents, Orchestrators, and Resources do not require paid plans.'
