@@ -217,6 +217,7 @@ List of AI-powered cloud-based developer tools.
 | [VibeKit](https://vibekit.bot)              | BYOK or [Builder](https://vibekit.bot/pricing) (20 \$/m) | No            | Yes       | No          | Full-stack |
 | [replit Agent][replit-ref]                  | Pro (20 \$/m)                                            | No            | Yes       | No          | Full-stack |
 | [WeInc](https://we.inc)                     | [Starter](https://we.inc/pricing) (20 \$/m)              | No            | Yes       | No          | Full-stack |
+| [Greta.sh](https://www.greta.sh)            | [Starter](https://www.greta.sh/pricing) (20 \$/m)        | -             | Yes       | No          | Full-stack |
 | [Wegic](https://wegic.ai)                   | [Starter](https://wegic.ai/pricing) (24 \$/m)            | No            | No        | No          | Frontend   |
 | [Lovable](https://lovable.dev)              | [Pro](https://lovable.dev/pricing) (25 \$/m)             | No            | Yes       | No          | Frontend   |
 | [Bolt.new](https://bolt.new)                | [Pro](https://bolt.new/pricing) (25 \$/m)                | No            | Yes       | No          | Full-stack |
