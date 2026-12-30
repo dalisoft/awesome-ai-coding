@@ -212,6 +212,7 @@ List of AI-powered cloud-based developer tools.
 | [Memex](https://memex.tech)                 | [Build](https://memex.tech/pricing) (10 \$/m)            | 1,000 credits | Yes       | No          | -          |
 | [Durable](https://durable.co)               | [Starter](https://durable.co/pricing) (15 \$/m)          | No            | No        | No          | Frontend   |
 | [CodeParrot](https://codeparrot.ai)         | [Pro](https://codeparrot.ai/pricing) (19 \$/m)           | 2-week        | No        | No          | Frontend   |
+| [Automatio](https://automatio.ai)           | [Paid](https://automatio.ai/pricing) (18 \$/m)           | No            | Yes       | No          | Full-stack |
 | [Co](https://www.co.dev)                    | [Pro](https://www.co.dev/pricing) (19 \$/m)              | No            | Yes       | No          | Full-stack |
 | [v0](https://v0.app)                        | [Premium](https://v0.app/pricing) (20 \$/m)              | No            | Yes       | No          | Frontend   |
 | [VibeKit](https://vibekit.bot)              | BYOK or [Builder](https://vibekit.bot/pricing) (20 \$/m) | No            | Yes       | No          | Full-stack |
