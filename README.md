@@ -76,6 +76,7 @@ sorted by minimal plan price.
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
 | [QCode.cc](https://qcode.cc)                 | [Pricing](https://qcode.cc/en/models)         | -     | -           |
 | [AI Code With](https://aicodewith.ai/en)     | [Pricing](https://aicodewith.ai/en/pricing)   | -     | -           |
+| [Teapot Router](https://teapotrouter.com)      | [Pricing](https://teapotrouter.com/pricing) (pay-as-you-go, $3 min top-up) | -     | -           |
 
 ### Subscriptions
 
