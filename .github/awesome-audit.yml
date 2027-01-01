@@ -43,5 +43,5 @@ criteria:
     UI component kit, CMS, VPS host, or dead site
   extra_rules:
     - 'Providers > Subscriptions accepts official first-party subscriptions and legitimate official-partnership token passes/plans (e.g., Vercel Token Pass, RouterPlus DeepSeek Pass, Kilo Pass, Cline Pass); unofficial/shadow reseller proxies go to Providers > Proxy services.'
-    - 'Paid plans must list flat monthly pricing ($/m, no yearly discount math) with direct canonical links (no referrals, no trailing slash, no bottom reference cites) and an English version of the site.'
-    - 'SaaS / Web-app is for AI coding web-app builders (e.g., Lovable); Subscription plan trackers should show API-equivalent value or plan task limits; free/OSS Tools, Coding Agents, Orchestrators, and Resources do not require paid plans.'
+    - 'Paid plans must list flat monthly pricing (no yearly discount math) with direct canonical links (no referrals, no trailing slash, no bottom reference cites) and an English version of the site. Allowed currencies: USD (`$/m`) and EUR (`€/m`) only — keep native EUR as EUR (sorted by exchange rate as of submission date) and convert any other currency to the closest allowed currency (USD or EUR).'
+    - 'SaaS / Web-app is for AI coding web-app builders (e.g., Lovable); Subscription plan trackers should show API-equivalent value or plan task limits; free/OSS Tools, Coding Agents, Orchestrators, and Resources do not require paid plans (and match neighboring table rows, e.g. `-` instead of `Free` in `Minimal plan` for free/OSS Orchestrators).'
