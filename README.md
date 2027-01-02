@@ -286,6 +286,7 @@ List of AI-powered command-line coding-agent tools. See [feature matrix](./FEATU
 |-------------------------------------------------------|------|--------------|----------|--------|-------|-----------|-------------|
 | [agent-manager](https://agent-manager.dev)            | TUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [AgentBox](https://agent-box.sh)                      | CLI  | -            | Your sub | -      | -     | -         | Yes         |
+| [Alook](https://alook.ai)                             | GUI  | Free         | Your sub | -      | -     | -         | Yes         |
 | [AndCode](https://github.com/yuga-hashimoto/and-code) | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [bb](https://getbb.app)                               | GUI  | -            | Your sub | -      | -     | -         | Yes         |
 | [Bello](https://github.com/Makson179/Bello)           | CLI  | -            | Your sub | -      | -     | -         | Yes         |
